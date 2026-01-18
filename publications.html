@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>OFED · Publications</title>
+  <link rel="stylesheet" href="assets/style.css"/>
+  
+</head>
+
+<body data-page="publications">
+  <header class="topbar">
+    <div class="brand">Ozone-depleting Substances & Fluorinated gases Emissions Database (OFED)
+      <small>Static prototype · login required for data modules</small>
+    </div>
+    <a id="authBtnLink" href="login.html"><button id="authBtn" class="authBtn">Login/Sign up</button></a>
+  </header>
+  <nav class="navrow">
+    <a class="tab" href="index.html">OFED database<br/>Introduction</a>
+    <a class="tab" data-protected href="inventory.html">OFED Inventory<br/>Emission</a>
+    <a class="tab" data-protected href="inversion.html">OFED Inversion<br/>Emission</a>
+    <a class="tab" data-protected href="other.html">OFED and<br/>Other datasets</a>
+    <a class="tab" href="about.html">About Team</a>
+    <a class="tab" href="methodology.html">Methodology</a>
+    <a class="tab" href="publications.html">Publications</a>
+  </nav>
+  <div class="container">
+    <a id="logoutLink" class="small hidden" href="#">Logout</a>
+  </div>
+
+  <div class="container" data-page="publications">
+    <h2 class="pageTitle">Publications</h2>
+    <p class="subTitle">Selected outputs supporting OFED datasets (examples; replace with your curated list).</p>
+
+    <div class="card">
+      <table class="table">
+        <thead><tr><th>Gas</th><th>Year range</th><th>Region</th><th>Reference</th></tr></thead>
+        <tbody>
+          <tr><td>HFC-23</td><td>2015–2024</td><td>China / East Asia</td><td>Author et al., Year. Title. Journal. DOI</td></tr>
+          <tr><td>Multiple HFCs</td><td>2011–2024</td><td>China</td><td>Author et al., Year. Title. Journal. DOI</td></tr>
+          <tr><td>CFCs / HCFCs</td><td>1980–2020</td><td>China</td><td>Author et al., Year. Title. Journal. DOI</td></tr>
+        </tbody>
+      </table>
+      <div class="small">Tip: You can maintain this table from a CSV/JSON and render it dynamically in the next iteration.</div>
+    </div>
+
+    <script src="assets/app.js"></script>
+  </div>
+</body>
+</html>

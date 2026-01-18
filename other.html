@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>OFED · Other datasets</title>
+  <link rel="stylesheet" href="assets/style.css"/>
+  
+  <script src="https://cdn.plot.ly/plotly-2.27.0.min.js"></script>
+  <script src="assets/data.js"></script>
+
+</head>
+
+<body data-page="other">
+  <header class="topbar">
+    <div class="brand">Ozone-depleting Substances & Fluorinated gases Emissions Database (OFED)
+      <small>Static prototype · login required for data modules</small>
+    </div>
+    <a id="authBtnLink" href="login.html"><button id="authBtn" class="authBtn">Login/Sign up</button></a>
+  </header>
+  <nav class="navrow">
+    <a class="tab" href="index.html">OFED database<br/>Introduction</a>
+    <a class="tab" data-protected href="inventory.html">OFED Inventory<br/>Emission</a>
+    <a class="tab" data-protected href="inversion.html">OFED Inversion<br/>Emission</a>
+    <a class="tab" data-protected href="other.html">OFED and<br/>Other datasets</a>
+    <a class="tab" href="about.html">About Team</a>
+    <a class="tab" href="methodology.html">Methodology</a>
+    <a class="tab" href="publications.html">Publications</a>
+  </nav>
+  <div class="container">
+    <a id="logoutLink" class="small hidden" href="#">Logout</a>
+  </div>
+
+  <div class="container" data-page="other">
+    <h2 class="pageTitle">Other datasets</h2>
+    <p class="subTitle">Filter by gas, region and source. Charts are interactive (zoom/hover/legend).</p>
+
+    <div class="card">
+      <div class="controls">
+        <div>
+          <label>Gas</label>
+          <select id="gasSelect"></select>
+        </div>
+        <div>
+          <label>Region</label>
+          <select id="regionSelect"></select>
+        </div>
+        <div>
+          <label>Source</label>
+          <select id="sourceSelect"></select>
+        </div>
+        <div>
+          <button class="btn primary" id="downloadBtn">Download filtered CSV</button>
+        </div>
+      </div>
+      <div id="chart" style="min-height:420px;"></div>
+      <div class="small">Unit: Gg/yr · Years: 1980–2025</div>
+    </div>
+
+    <div class="footer small">Raw cleaned dataset: <a href="data/records_Ggyr_1980_2025_clean.json" download>records_Ggyr_1980_2025_clean.json</a></div>
+  </div>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

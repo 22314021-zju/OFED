@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>OFED · Introduction</title>
+  <link rel="stylesheet" href="assets/style.css"/>
+  
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="brand">Ozone-depleting Substances & Fluorinated gases Emissions Database (OFED)
+      <small>Static prototype · login required for data modules</small>
+    </div>
+    <a id="authBtnLink" href="login.html"><button id="authBtn" class="authBtn">Login/Sign up</button></a>
+  </header>
+  <nav class="navrow">
+    <a class="tab" href="index.html">OFED database<br/>Introduction</a>
+    <a class="tab" data-protected href="inventory.html">OFED Inventory<br/>Emission</a>
+    <a class="tab" data-protected href="inversion.html">OFED Inversion<br/>Emission</a>
+    <a class="tab" data-protected href="other.html">OFED and<br/>Other datasets</a>
+    <a class="tab" href="about.html">About Team</a>
+    <a class="tab" href="methodology.html">Methodology</a>
+    <a class="tab" href="publications.html">Publications</a>
+  </nav>
+  <div class="container">
+    <a id="logoutLink" class="small hidden" href="#">Logout</a>
+  </div>
+
+  <div class="container">
+    <div class="grid">
+      <section class="heroBox">
+        <h1>Introduction</h1>
+        <p>
+          OFED is a curated emissions database for ozone-depleting substances (ODS) and fluorinated gases (HFCs, PFCs, SF₆, etc.).
+          It is designed to support transparent comparison of bottom-up inventories and top-down inversion estimates, and to enable
+          reproducible analysis and visualization.
+        </p>
+        <p>
+          Use the navigation tabs to explore modules. Data pages and downloads require login.
+        </p>
+        <div class="heroLinks">
+          <a href="inventory.html">Inventory emission module</a>
+          <a href="inversion.html">Inversion emission module</a>
+          <a href="other.html">Other datasets</a>
+        </div>
+      </section>
+
+      <aside class="card">
+        <h2 class="pageTitle">What’s inside</h2>
+        <p class="subTitle">A standard record schema across datasets: <b>gas · region · source · year · value</b> (unit: Gg/yr).</p>
+        <div class="kpi">
+          <div class="k"><div class="n">1980–2025</div><div class="l">Temporal coverage</div></div>
+          <div class="k"><div class="n">ODS + F-gases</div><div class="l">CFCs/HCFCs/HFCs/PFCs/SF₆…</div></div>
+          <div class="k"><div class="n">Interactive</div><div class="l">Filter by gas/region/source</div></div>
+          <div class="k"><div class="n">Download</div><div class="l">CSV export (after login)</div></div>
+        </div>
+        <div class="footer">
+          Contact: <a href="mailto:ofed@yourlab.org">ofed@yourlab.org</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

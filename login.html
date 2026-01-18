@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>OFED · Login/Sign up</title>
+  <link rel="stylesheet" href="assets/style.css"/>
+  
+</head>
+
+<body data-page="login">
+  <header class="topbar">
+    <div class="brand">Ozone-depleting Substances & Fluorinated gases Emissions Database (OFED)
+      <small>Login required for data modules</small>
+    </div>
+    <a href="index.html"><button class="authBtn">Back</button></a>
+  </header>
+  <div class="container">
+    <div class="formBox">
+      <div id="errorBox" class="error hidden"></div>
+      <div class="card" id="loginBox">
+        <h2 class="pageTitle">Login</h2>
+        <div class="small" id="testHint"></div>
+        <form id="loginForm">
+          <div class="formRow">
+            <div>
+              <label>Email</label>
+              <input id="loginEmail" type="email" required placeholder="name@institution.org" />
+            </div>
+            <div>
+              <label>Password</label>
+              <input id="loginPassword" type="password" required placeholder="••••••••" />
+            </div>
+          </div>
+          <div class="formActions">
+            <button class="btn primary" type="submit">Login</button>
+            <a class="small" href="#" id="showSignup">Create an account</a>
+          </div>
+        </form>
+      </div>
+
+      <div class="card hidden" id="signupBox">
+        <h2 class="pageTitle">Sign up</h2>
+        <form id="signupForm">
+          <div class="formRow two">
+            <div>
+              <label>Full name</label>
+              <input id="suName" required />
+            </div>
+            <div>
+              <label>Country</label>
+              <input id="suCountry" />
+            </div>
+          </div>
+          <div class="formRow two">
+            <div>
+              <label>Organization (Level 1)</label>
+              <input id="suOrg1" placeholder="University / Company" />
+            </div>
+            <div>
+              <label>Organization (Level 2)</label>
+              <input id="suOrg2" placeholder="Department / Lab" />
+            </div>
+          </div>
+          <div class="formRow two">
+            <div>
+              <label>Email</label>
+              <input id="suEmail" type="email" required />
+            </div>
+            <div>
+              <label>Password (>=6 chars)</label>
+              <input id="suPassword" type="password" minlength="6" required />
+            </div>
+          </div>
+          <div class="formActions">
+            <button class="btn primary" type="submit">Create account</button>
+            <a class="small" href="#" id="showLogin">Back to login</a>
+          </div>
+        </form>
+      </div>
+
+      <div class="footer small">This prototype uses browser localStorage/sessionStorage (no server). For production, replace with real authentication.</div>
+    </div>
+  </div>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

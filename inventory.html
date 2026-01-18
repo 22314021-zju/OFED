@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>OFED · Inventory Emission</title>
+  <link rel="stylesheet" href="assets/style.css"/>
+  
+  <script src="https://cdn.plot.ly/plotly-2.27.0.min.js"></script>
+  <script src="assets/data.js"></script>
+
+</head>
+
+<body data-page="inventory">
+  <header class="topbar">
+    <div class="brand">Ozone-depleting Substances & Fluorinated gases Emissions Database (OFED)
+      <small>Static prototype · login required for data modules</small>
+    </div>
+    <a id="authBtnLink" href="login.html"><button id="authBtn" class="authBtn">Login/Sign up</button></a>
+  </header>
+  <nav class="navrow">
+    <a class="tab" href="index.html">OFED database<br/>Introduction</a>
+    <a class="tab" data-protected href="inventory.html">OFED Inventory<br/>Emission</a>
+    <a class="tab" data-protected href="inversion.html">OFED Inversion<br/>Emission</a>
+    <a class="tab" data-protected href="other.html">OFED and<br/>Other datasets</a>
+    <a class="tab" href="about.html">About Team</a>
+    <a class="tab" href="methodology.html">Methodology</a>
+    <a class="tab" href="publications.html">Publications</a>
+  </nav>
+  <div class="container">
+    <a id="logoutLink" class="small hidden" href="#">Logout</a>
+  </div>
+
+  <div class="container" data-page="inventory">
+    <h2 class="pageTitle">Inventory Emission</h2>
+    <p class="subTitle">1) Team inventory visualization · 2) Methodology · 3) Publications.</p>
+
+    <!-- (1) Team inventory visualization -->
+    <div class="card">
+      <h3 style="margin:0 0 8px;">Team inventory visualization</h3>
+      <div class="controls">
+        <div>
+          <label>Gas</label>
+          <select id="gasSelect"></select>
+        </div>
+        <div>
+          <label>Region</label>
+          <select id="regionSelect"></select>
+        </div>
+        <div>
+          <label>Year start</label>
+          <select id="yearStartSelect"></select>
+        </div>
+        <div>
+          <label>Year end</label>
+          <select id="yearEndSelect"></select>
+        </div>
+        <div>
+          <label>Metric</label>
+          <select id="metricSelect">
+            <option value="Total">Total</option>
+            <option value="Sector">Sector</option>
+          </select>
+        </div>
+        <div>
+          <label>Source</label>
+          <select id="sourceSelect"></select>
+        </div>
+        <div>
+          <button class="btn primary" id="downloadBtn">Download filtered CSV</button>
+        </div>
+      </div>
+      <div id="chart" style="min-height:420px;"></div>
+      <div class="small">Unit: Gg/yr · Years: 1980–2025</div>
+      <div class="notice" style="margin-top:12px;">If you notice any omissions or errors, please email us at <a href="mailto:ofed@zju.edu.cn">ofed@zju.edu.cn</a>.</div>
+    </div>
+
+    <!-- (2) Methodology -->
+    <div class="card" style="margin-top:14px;">
+      <h3 style="margin:0 0 8px;">Methodology (Inventory)</h3>
+      <p class="small" style="margin:0;line-height:1.7;">
+        Inventory emissions are bottom-up estimates compiled from national reports and global databases (e.g., UNFCCC submissions, EDGAR, MEIC, ECCAD). OFED harmonizes these sources to a consistent unit (Gg/yr) and provides standardized metadata (gas, region, study/source, year). For full details on data screening, unit conversions, and source categorization, please refer to the <a href="methodology.html">Methodology</a> page.
+      </p>
+    </div>
+
+    <!-- (3) Publications -->
+    <div class="card" style="margin-top:14px;">
+      <h3 style="margin:0 0 8px;">Publications (Team)</h3>
+      <p class="small" style="margin:0 0 10px;">Selected team publications used in OFED. Columns: gas · year range · region · reference.</p>
+      <table class="table">
+        <thead>
+          <tr><th>Gas</th><th>Year range</th><th>Region</th><th>Reference</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>HFC-23</td><td>2015–2023</td><td>Multiple</td><td>Adam et al., 2024</td></tr>
+          <tr><td>Multiple</td><td>2015–2019</td><td>China</td><td>Bai et al., 2023</td></tr>
+          <tr><td>Multiple</td><td>2015–2020</td><td>Multiple</td><td>Choi et al., 2024</td></tr>
+          <tr><td>HFC-152a</td><td>2018–2020</td><td>China</td><td>Du et al., 2024</td></tr>
+          <tr><td>Multiple</td><td>2022</td><td>China; Northern China</td><td>Hu et al., 2025</td></tr>
+          <tr><td>HFC-23</td><td>2021–2023</td><td>Eastern China</td><td>Huang et al., 2024</td></tr>
+          <tr><td>Multiple</td><td>2022–2023</td><td>Southern China</td><td>Li et al., 2025</td></tr>
+          <tr><td>HFC-134a</td><td>2018–2020</td><td>China</td><td>Ma et al., 2025</td></tr>
+          <tr><td>HFC-23</td><td>2015–2019</td><td>Multiple</td><td>Park et al., 2023</td></tr>
+          <tr><td>Multiple</td><td>2015–2020</td><td>China</td><td>Wu et al., 2023</td></tr>
+          <tr><td>HFC-134a</td><td>2015–2020</td><td>China</td><td>Xiang et al., 2022</td></tr>
+          <tr><td>HFC-134a</td><td>2015–2020</td><td>China</td><td>Yi et al., 2023a</td></tr>
+          <tr><td>Multiple</td><td>2021</td><td>Northern China</td><td>Yi et al., 2023b (HCFC-22 as a tracer)</td></tr>
+          <tr><td>HFC-23</td><td>2015–2020</td><td>China</td><td>Zhao et al., 2023</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="footer small">Raw cleaned dataset: <a href="data/records_Ggyr_1980_2025_clean.json" download>records_Ggyr_1980_2025_clean.json</a></div>
+  </div>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

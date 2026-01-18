@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>OFED · About Team</title>
+  <link rel="stylesheet" href="assets/style.css"/>
+  
+</head>
+
+<body data-page="about">
+  <header class="topbar">
+    <div class="brand">Ozone-depleting Substances & Fluorinated gases Emissions Database (OFED)
+      <small>Static prototype · login required for data modules</small>
+    </div>
+    <a id="authBtnLink" href="login.html"><button id="authBtn" class="authBtn">Login/Sign up</button></a>
+  </header>
+  <nav class="navrow">
+    <a class="tab" href="index.html">OFED database<br/>Introduction</a>
+    <a class="tab" data-protected href="inventory.html">OFED Inventory<br/>Emission</a>
+    <a class="tab" data-protected href="inversion.html">OFED Inversion<br/>Emission</a>
+    <a class="tab" data-protected href="other.html">OFED and<br/>Other datasets</a>
+    <a class="tab" href="about.html">About Team</a>
+    <a class="tab" href="methodology.html">Methodology</a>
+    <a class="tab" href="publications.html">Publications</a>
+  </nav>
+  <div class="container">
+    <a id="logoutLink" class="small hidden" href="#">Logout</a>
+  </div>
+
+  <div class="container" data-page="about">
+    <h2 class="pageTitle">About Team</h2>
+    <div class="card">
+      <p><b>OFED</b> is maintained by a research team focusing on atmospheric observations, emission inventories, and inverse modeling for ODS and fluorinated gases.</p>
+      <p>Replace this section with your team description, affiliations, and contact information. Consider adding logos, collaborator list, and a short acknowledgement section.</p>
+      <p>Contact: <a href="mailto:ofed@yourlab.org">ofed@yourlab.org</a></p>
+    </div>
+    <script src="assets/app.js"></script>
+  </div>
+</body>
+</html>

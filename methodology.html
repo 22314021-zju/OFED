@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>OFED · Methodology</title>
+  <link rel="stylesheet" href="assets/style.css"/>
+  
+</head>
+
+<body data-page="methodology">
+  <header class="topbar">
+    <div class="brand">Ozone-depleting Substances & Fluorinated gases Emissions Database (OFED)
+      <small>Static prototype · login required for data modules</small>
+    </div>
+    <a id="authBtnLink" href="login.html"><button id="authBtn" class="authBtn">Login/Sign up</button></a>
+  </header>
+  <nav class="navrow">
+    <a class="tab" href="index.html">OFED database<br/>Introduction</a>
+    <a class="tab" data-protected href="inventory.html">OFED Inventory<br/>Emission</a>
+    <a class="tab" data-protected href="inversion.html">OFED Inversion<br/>Emission</a>
+    <a class="tab" data-protected href="other.html">OFED and<br/>Other datasets</a>
+    <a class="tab" href="about.html">About Team</a>
+    <a class="tab" href="methodology.html">Methodology</a>
+    <a class="tab" href="publications.html">Publications</a>
+  </nav>
+  <div class="container">
+    <a id="logoutLink" class="small hidden" href="#">Logout</a>
+  </div>
+
+  <div class="container" data-page="methodology">
+    <h2 class="pageTitle">Methodology</h2>
+    <div class="card">
+      <p>OFED harmonizes multiple emission datasets into a consistent schema (gas, region, source, year, value; unit: Gg/yr). This prototype provides:</p>
+      <ul>
+        <li><b>Inventory module:</b> sources typically derived from activity data, national reports, or global inventories (heuristically classified).</li>
+        <li><b>Inversion module:</b> sources derived from atmospheric observations and transport/inversion frameworks (heuristically classified).</li>
+        <li><b>Other datasets:</b> CH4 and N2O included for comparison and demonstration.</li>
+      </ul>
+      <p>In this static prototype, “inventory vs inversion” is inferred from source keywords. In the production system, we recommend adding an explicit <code>type</code> field per record.</p>
+    </div>
+    <script src="assets/app.js"></script>
+  </div>
+</body>
+</html>
